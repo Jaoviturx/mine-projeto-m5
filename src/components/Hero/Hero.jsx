@@ -56,7 +56,9 @@ export default function Hero() {
           <div className={styles.modal}>
             <h3>Entre em contato</h3>
             <p>
-              Email: <strong>joaovitorcruci555@gmail.com</strong>
+              Email: <strong>joaovitorcruci555@gmail.com
+                jao553vitor@gmail.com
+              </strong>
             </p>
             <button onClick={toggleModal} className={styles.closeBtn}>
               Fechar
