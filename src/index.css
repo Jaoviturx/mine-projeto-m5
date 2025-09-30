@@ -1,0 +1,41 @@
+:root {
+  --primary-blue: #3f51b5;
+  --secondary-blue: #5c6bc0;
+  --text-white: #ffffff;
+  --text-light: #b0bec5;
+  --background-dark: #0f1a2d;
+  --background-light: #e3f2fd;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background-dark);
+  color: var(--text-white);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: var(--background-light);
+  }
+  a:hover {
+    color: var(--secondary-blue);
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}

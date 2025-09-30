@@ -1,0 +1,22 @@
+.containerMenu {
+  background-color: transparent;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 16px;
+}
+
+.menu li a {
+  color: var(--text-white);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu li a:hover {
+  color: var(--secondary-blue);
+}
